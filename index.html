@@ -104,6 +104,31 @@
             transition: background 0.3s;
         }
 
+        #newalbum {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            align-content: center;
+        }
+
+
+        #newalbum a,
+        h1,
+        h2,
+        h3 {
+            text-align: center;
+            grid-column: 2;
+            width: 100%;
+        }
+
+        #iltmaa {
+            grid-column: 2;
+            flex: 1;
+            min-width: 300px;
+            width: 100%;
+            padding-bottom: 10px;
+            border-radius: 10px;
+        }
+
         .btn:hover {
             background: #024a52;
         }
@@ -290,6 +315,15 @@
         <a class="btn" href="https://tidal.com/artist/30686317/u" target="_blank">Listen</a>
     </section>
 
+    <section id="newalbum">
+        <h2>I'd Like to Meet an Alien</h2>
+        <h3>Out December 12th</h3>
+        <img src="images/I’d like to meet an alien.png" id="iltmaa" alt="Album Cover">
+        <br>
+        <a class="btn" href="https://jaysonhaslambrock.bandcamp.com/album/id-like-to-meet-an-alien">Early Access on
+            Bandcamp</a>
+    </section>
+
     <!-- ABOUT -->
     <section id="about">
         <img src="images/Profile.jpeg" alt="Reel Boy portrait" />
@@ -321,15 +355,7 @@
         <h3 class="music-headings">Singles</h3>
         <div class="music-grid">
 
-            <div class="track">
-                <h2>Falling:</h2>
-                <iframe src="https://embed.tidal.com/tracks/490038231" width="350px" height="200"
-                    allow="encrypted-media; fullscreen; clipboard-write https://embed.tidal.com; web-share"
-                    sandbox="allow-same-origin allow-scripts allow-forms allow-popups allow-popups-to-escape-sandbox"
-                    style="color-scheme: light dark" title="TIDAL Embed Player"></iframe>
-                <br>
-                <a class="btn" href="https://tidal.com/artist/30686317/u" target="_blank">Listen</a>
-            </div>
+
             <div class="track">
                 <h2>Lay On The Earth:</h2>
                 <iframe src="https://embed.tidal.com/tracks/485991622" width="350px" height="200"
@@ -349,15 +375,7 @@
                 <a class="btn" href="https://tidal.com/artist/30686317/u" target="_blank">Listen</a>
             </div>
 
-            <div class="track">
-                <h2>Dizzy:</h2>
-                <iframe src="https://embed.tidal.com/tracks/485957361" width="350px" height="200"
-                    allow="encrypted-media; fullscreen; clipboard-write https://embed.tidal.com; web-share"
-                    sandbox="allow-same-origin allow-scripts allow-forms allow-popups allow-popups-to-escape-sandbox"
-                    style="color-scheme: light dark" title="TIDAL Embed Player"></iframe>
-                <br>
-                <a class="btn" href="https://tidal.com/artist/30686317/u" target="_blank">Listen</a>
-            </div>
+
         </div>
         <h3 class="music-headings">Albums</h3>
         <div class="music-grid">
@@ -416,10 +434,10 @@
             </thead>
             <tbody>
                 <tr>
-                    <td>May 8th</td>
-                    <td>Saint George, Ut</td>
-                    <td>Amusement Co.</td>
-                    <td><a href="#" style="color:var(--accent);">Tickets at Door</a></td>
+                    <td>N/A</td>
+                    <td>N/A</td>
+                    <td>N/A</td>
+                    <td><a href="#" style="color:var(--accent);">N/A</a></td>
                 </tr>
 
             </tbody>
